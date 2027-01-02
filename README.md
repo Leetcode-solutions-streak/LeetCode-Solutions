@@ -417,6 +417,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Leetcode-solutions-streak/LeetCode-Solutions/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/Leetcode-solutions-streak/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Leetcode-solutions-streak/LeetCode-Solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/Leetcode-solutions-streak/LeetCode-Solutions/tree/master/0786-k-th-smallest-prime-fraction) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Leetcode-solutions-streak/LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -783,4 +784,8 @@
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/Leetcode-solutions-streak/LeetCode-Solutions/tree/master/0051-n-queens) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Leetcode-solutions-streak/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
